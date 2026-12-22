@@ -24,6 +24,7 @@ inst_os     = { ['windows'] }
 platforms   = { ['windows-x86'] ['windows-x64'] }
 md5         = ['']
 filename    = ['moai-v2.3-bin-windows.zip']
+pkg_rev     = ['2.3.0']
 @@.
 
 @@V cygwin
