@@ -7,7 +7,7 @@ url_root = {
 @@.
 
 @@V common
-rev         = ['2.3.0']
+rev         = ['2.3.1']
 rrkx        = ['1.0']
 rrk_api_ver = ['1.0']
 inst_os     = {}
